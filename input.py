@@ -1,0 +1,7 @@
+roll_number = input("Enter your roll number: ")
+student_class = input("Enter your class: ")
+year = input("Enter your year: ")
+print("\n--- Student Information ---")
+print("Roll Number:", roll_number)
+print("Class:", student_class)
+print("Year:", year)
